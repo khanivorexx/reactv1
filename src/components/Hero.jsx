@@ -2,8 +2,9 @@ export const Hero = () => {
   return (
     <div
       className="
-    p-7
     mt-5
+    max-w-7xl
+    m-auto
     "
     >
       <div

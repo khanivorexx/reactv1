@@ -5,8 +5,8 @@ export const Container2 = () => {
     p-7
     mt-5
     pb-30
-    border-b-1
-    border-gray-500/10
+    max-w-7xl
+    m-auto
     "
     >
       <div
